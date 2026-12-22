@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Dataset
+data/
+
+# DuckDB database
+*.duckdb
+
+# IDE files
+.vscode/
+.idea/
